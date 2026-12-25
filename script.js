@@ -134,7 +134,9 @@
       const rc = document.getElementById('ghReposCount');
       const fc = document.getElementById('ghFollowersCount');
       const fgc = document.getElementById('ghFollowingCount');
+      const bp = document.getElementById('ghBoxReposPill');
       if (rc && typeof u.public_repos === 'number') rc.textContent = String(u.public_repos);
+      if (bp && typeof u.public_repos === 'number') bp.textContent = `${u.public_repos} public`;
       if (fc && typeof u.followers === 'number') fc.textContent = String(u.followers);
       if (fgc && typeof u.following === 'number') fgc.textContent = String(u.following);
     })
